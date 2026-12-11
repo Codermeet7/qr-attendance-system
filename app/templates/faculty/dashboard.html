@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block title %}Faculty Dashboard{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-md-3">
+        <div class="card bg-primary text-white shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Total Courses</h5>
+                <h2 class="display-4">{{ total_courses }}</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card bg-success text-white shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Total Classes</h5>
+                <h2 class="display-4">{{ total_classes }}</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card bg-info text-white shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Total Subjects</h5>
+                <h2 class="display-4">{{ total_subjects }}</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card bg-warning text-white shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Total Students</h5>
+                <h2 class="display-4">{{ total_students }}</h2>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-12">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Welcome, Faculty</h5>
+                <p class="text-muted">
+                    Use the navigation menu to manage Courses, Classes, Subjects,
+                    and Students. All actions are logged and secure.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
